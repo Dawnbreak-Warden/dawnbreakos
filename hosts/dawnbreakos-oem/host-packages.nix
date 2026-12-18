@@ -10,11 +10,8 @@
     kdePackages.kate
     kdePackages.konsole
     obsidian
-    zapzap
     discord
-#     (discord.override {
-#       withVencord = true;
-#     })
+    zapzap
     libreoffice-qt
     hunspell
     gnome-system-monitor
@@ -38,8 +35,10 @@
     icu
     tree
     nss
-#     aircrack-ng
+    blender
+    gimp
   ];
+
   programs.nix-ld = {
   enable = true;
     libraries = with pkgs; [

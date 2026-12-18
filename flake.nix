@@ -15,7 +15,6 @@
     nvf.url = "github:notashelf/nvf";
     stylix.url = "github:danth/stylix/master";
     nix-flatpak.url = "github:gmodena/nix-flatpak?ref=latest";
-    millennium.url = "github:SteamClientHomebrew/Millennium?dir=packages/nix";
     zen-browser.url = "github:0xc000022070/zen-browser-flake";
     # Checking nixvim to see if it's better
     nixvim = {

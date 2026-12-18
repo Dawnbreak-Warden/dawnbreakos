@@ -17,10 +17,21 @@ pkgs.writeShellApplication {
       pkgs.systemdMinimal
       pkgs.libpulseaudio
       pkgs.libglvnd
-    ]}"
+      pkgs.vulkan-loader
+      pkgs.pipewire
+      pkgs.alsa-lib
 
-    exec java \
-      -jar "$HOME/Desktop/Dawnbreak Launcher/Dawnbreak-MC-Launcher.jar" \
+      # Qt6 dependencies
+      pkgs.qt6.qtbase
+      pkgs.qt6.qtdeclarative
+
+      # C++ runtime
+      pkgs.stdenv.cc.cc.lib
+    ]}:/run/opengl-driver/lib''${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
+
+    export DAWNBREAK_BACKEND_JAR="$HOME/Desktop/Dawnbreak Launcher/DBMCLBE.jar"
+
+    exec "$HOME/Desktop/Dawnbreak Launcher/Dawnbreak-MC-Launcher" \
       --working-dir "$HOME/Desktop/Dawnbreak Launcher" \
       "$@"
   '';

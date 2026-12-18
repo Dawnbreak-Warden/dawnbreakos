@@ -36,7 +36,7 @@ in {
       ./xdg.nix
       ./zoxide.nix
       ./zsh
-      ./vencord.nix
+#       ./vencord.nix
       ./fuzzel.nix
       ./face.nix
     ]

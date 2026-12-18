@@ -82,6 +82,7 @@
   "audio/wav" = [ "vlc.desktop" ];
   "audio/flac" = [ "vlc.desktop" ];
   "audio/x-wav" = [ "vlc.desktop" ];
+  "audio/x-vorbis+ogg" = ["vlc.desktop"];
   # Torrenting
   "application/x-bittorrent" = [ "org.qbittorrent.qBittorrent.desktop" ];
   "x-scheme-handler/magnet" = [ "org.qbittorrent.qBittorrent.desktop" ];
@@ -115,7 +116,7 @@
   # Set Stylix Image
   # This will set your color palette
   # Add new images to ~/dawnbreakos/wallpapers
-  stylixImage = ../../wallpapers/Dazai-kun.png;
+  stylixImage = ../../wallpapers/Dazai-kun3.png;
 
   # Set Animation style
   # Available options are:

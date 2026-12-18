@@ -29,15 +29,20 @@ pkgs.writeShellScriptBin "hm-find" ''
   echo "🚨 The following backup files are preventing Home Manager from rebuilding:"
   echo "$FILES" | tr ' ' '\n'
 
-  # Ask for user confirmation before deletion
+  echo "🗑️ Deleting files..." | tee -a "$LOG_FILE"
+  echo "$FILES" | xargs rm -v | tee -a "$LOG_FILE"
+  echo "✅ Cleanup completed at $(date)" | tee -a "$LOG_FILE"
+  clear
+
+  # Ask for user confirmation before deletion (Deleted)
   #read -p "❓ Do you want to remove these files? (y/N): " confirm
-  if [[ "$confirm" == "y" || "$confirm" == "Y" ]]; then
-      echo "🗑️ Deleting files..." | tee -a "$LOG_FILE"
-      echo "$FILES" | xargs rm -v | tee -a "$LOG_FILE"
-      echo "✅ Cleanup completed at $(date)" | tee -a "$LOG_FILE"
-      clear
-  else
-      echo "⛔ No files were removed." | tee -a "$LOG_FILE"
-      clear
-  fi
+  #if [[ "$confirm" == "y" || "$confirm" == "Y" ]]; then
+  #    echo "🗑️ Deleting files..." | tee -a "$LOG_FILE"
+  #    echo "$FILES" | xargs rm -v | tee -a "$LOG_FILE"
+  #    echo "✅ Cleanup completed at $(date)" | tee -a "$LOG_FILE"
+  #    clear
+  #else
+  #    echo "⛔ No files were removed." | tee -a "$LOG_FILE"
+  #    clear
+  #fi
 ''

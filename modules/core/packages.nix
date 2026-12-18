@@ -45,7 +45,7 @@ in {
       eza # Beautiful ls Replacement
       ffmpeg # Terminal Video / Audio Editing
       fd # find util needed for emacs but good util regardless vs. find
-      gimp # Great Photo Editor
+      krita # Great Photo Editor
       gnumake # Needed for emacs
       power-profiles-daemon
       mesa-demos # needed for inxi diag util
@@ -66,7 +66,6 @@ in {
       pandoc # format MD to HTML for cheatsheet parser
       pavucontrol # For Editing Audio Levels & Devices
       pciutils # Collection Of Tools For Inspecting PCI Devices
-      picard # For Changing Music Metadata & Getting Cover Art
       pkg-config # Wrapper Script For Allowing Packages To Get Info On Others
       playerctl # Allows Changing Media Volume Through Scripts
       vlc # audio player
@@ -79,7 +78,6 @@ in {
       upower
       uwsm # Universal Wayland Session Manager (optional must be enabled)
       v4l-utils # Used For Things Like OBS Virtual Camera
-      waypaper # Change wallpaper
       wget # Tool For Fetching Files With Links
       ytmdl # Tool For Downloading Audio From YouTube
       python3 # Python 3 programming language
