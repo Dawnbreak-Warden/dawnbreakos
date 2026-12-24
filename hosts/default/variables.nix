@@ -116,7 +116,7 @@
   # Set Stylix Image
   # This will set your color palette
   # Add new images to ~/dawnbreakos/wallpapers
-  stylixImage = ../../wallpapers/Dazai-kun3.png;
+  stylixImage = ../../wallpapers/Miyabi-ZZZ.png;
 
   # Set Animation style
   # Available options are:
